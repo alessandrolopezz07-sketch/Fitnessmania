@@ -1,0 +1,65 @@
+{
+  "expo": {
+    "name": "Fitnesmania",
+    "slug": "Fitnesmania",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "locales": {},
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.fitnesmania.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Die Kamera wird zum Scannen von Barcodes und für Fortschrittsbilder verwendet.",
+        "NSPhotoLibraryUsageDescription": "Zugriff auf die Galerie, um Fortschrittsbilder hinzuzufügen.",
+        "NSFaceIDUsageDescription": "Face ID wird verwendet, um die App zu entsperren."
+      }
+    },
+    "android": {
+      "package": "com.fitnesmania.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.USE_BIOMETRIC",
+        "android.permission.USE_FINGERPRINT",
+        "android.permission.SCHEDULE_EXACT_ALARM"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-sharing",
+      "@react-native-community/datetimepicker",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Die Kamera wird zum Scannen von Barcodes und für Fortschrittsbilder verwendet."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Zugriff auf die Galerie, um Fortschrittsbilder hinzuzufügen.",
+          "cameraPermission": "Die Kamera wird zum Aufnehmen von Fortschrittsbildern verwendet."
+        }
+      ],
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Face ID wird verwendet, um die App zu entsperren."
+        }
+      ],
+      "expo-notifications"
+    ]
+  }
+}
